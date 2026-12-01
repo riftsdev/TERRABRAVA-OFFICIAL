@@ -1,0 +1,7 @@
+{
+  "name": "terrabrava-official",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-12-01",
+  "rules": [{"type":"Text","globs":["**/*.html"],"fallthrough":true}],
+  "d1_databases": [{"binding":"DB","database_name":"terrabrava-site-estatisticas","database_id":"080b6d12-a61d-41f3-9e8e-90930ea3a0cb"}]
+}
